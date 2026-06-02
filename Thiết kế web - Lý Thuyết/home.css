@@ -1,0 +1,272 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f5f1;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+}
+
+header {
+    width: 100%;
+    height: 100px;
+    background-color: #f0f5f1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #222;
+}
+
+.logo img {
+    width: 200px;
+    height: 100px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 0 50px;
+    transition: 0.5s;
+    font-size: 25px;
+}
+
+nav a:hover {
+    color: red;
+}
+
+.banner {
+    width: 100%;
+    height: 900px;
+    background-image: url('https://images.openai.com/static-rsc-4/GwQCA_XwOxsOoOktsSFEecsTM_AFgHGd3sVnBuTZWzlLADDrEEsNh9dhRpJjdEJ3YIORBlil4NK3yywInWwCE_62Q0EQISd6tvPIorQ1uR2DTmsFozwMQa6oWNf9EbbVwCBX66Ib6wwhLoQszY2WmVV9jznJZXEUMYcfQgmafaM?purpose=inline');
+    background-size: cover;
+    background-position: center;
+    margin-top: 70px;
+    position: relative;
+}
+
+.overlay {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 80px;
+}
+
+.overlay h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.overlay p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.News {
+    padding: 50px 80px;
+}
+
+.New-News h2 {
+    font-size: 32px;
+    margin-top: 10px;
+    color: rgb(207, 128, 58);
+}
+
+.New-News a {
+    background-color: rgb(216, 23, 58);
+    border: 1px solid rgb(190, 41, 46);
+    border-radius: 10px;
+    width: 120px;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 28px;
+    margin-top: 10px;
+    margin-bottom: 50px;
+    color: white;
+    transition: 0.5s
+}
+
+.New-News a:hover {
+    background-color: black;
+}
+
+.News-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.New-items {
+    background-color: #1a1a1a;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+    border: 1px solid #2a2a2a;
+}
+
+.New-items:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+    border: 1px solid red;
+}
+
+.New-items img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.News-info {
+    padding: 15px;
+}
+
+.News-info h3 {
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+.News-info p {
+    color: #b5b5b5;
+    font-size: 14px;
+}
+
+.Agents {
+    width: 100%;
+    height: 1000px;
+    background-color: rgb(255 70 85);
+    background-size: cover;
+    background-position: center;
+    margin-top: 70px;
+    position: relative;
+}
+
+.Agents-info {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    padding-left: 80px;
+}
+
+.Agents-cmt h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+.Agents-cmt p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.Agents-cmt a {
+    background-color: rgb(15, 25, 35);
+    border: 1px solid rgb(27, 52, 77);
+    border-radius: 10px;
+    width: 380px;
+    height: 80px;
+    text-align: center;
+    line-height: 80px;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 28px;
+    margin-top: 10px;
+    margin-bottom: 50px;
+    color: white;
+    transition: 0.5s
+}
+
+.Agents-cmt a:hover {
+    background-color: white;
+    color: black;
+}
+
+.Maps {
+    width: 100%;
+    height: 1000px;
+    background-color: #f0f5f1;
+    background-size: cover;
+    background-position: center;
+    margin-top: 70px;
+    position: relative;
+}
+
+.Maps-info {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    padding-left: 80px;
+}
+
+.Maps-img img {
+    width: 700px;
+    height: 700px;
+}
+
+.Maps-cmt h1 {
+    font-size: 80px;
+    margin-bottom: 10px;
+    color: black;
+}
+
+.Maps-cmt p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.Maps-cmt a {
+    background-color: rgb(216, 23, 58);
+    border: 1px solid rgb(190, 41, 46);
+    border-radius: 10px;
+    width: 380px;
+    height: 80px;
+    text-align: center;
+    line-height: 80px;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 28px;
+    margin-top: 10px;
+    margin-bottom: 50px;
+    color: white;
+    transition: 0.5s
+}
+
+.Maps-cmt a:hover {
+    background-color: black;
+}
+
+.social {
+    width: 100%;
+    height: 40px;
+    background-color: #f0f5f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.social img {
+    color: black;
+    width: 50px;
+    padding: 8px;
+    border-radius: 12px;
+    transition: 0.5s;
+}
+
+.social img:hover {
+    color: red;
+}
