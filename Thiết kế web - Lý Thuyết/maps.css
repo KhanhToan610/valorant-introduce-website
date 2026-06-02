@@ -1,0 +1,488 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(236 232 225);
+    font-family: Arial, Helvetica, sans-serif;
+    color: #ffffff;
+}
+
+header {
+    width: 100%;
+    height: 100px;
+    background-color: #f0f5f1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 80px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid #222;
+}
+
+.logo img {
+    width: 200px;
+    height: 100px;
+}
+
+nav a {
+    color: black;
+    text-decoration: none;
+    margin: 0 50px;
+    transition: 0.5s;
+    font-size: 25px;
+}
+
+nav a:hover {
+    color: red;
+}
+
+.maps-header {
+    width: 200px;
+    height: 300px;
+    display: flex;
+    position: relative;
+}
+
+.maps-header h1 {
+    position: absolute;
+    font-size: 70px;
+    margin-left: 50px;
+    padding-top: 200px;
+    color: rgb(22, 21, 21);
+}
+
+.maps {
+    width: 100%;
+    height: 1500px;
+    gap: 50px;
+}
+
+.maps-name {
+    width: 200px;
+    height: 150px;
+    display: flex;
+    position: relative;
+}
+
+.maps-name h2 {
+    position: absolute;
+    font-size: 50px;
+    margin-left: 50px;
+    padding-top: 100px;
+    color: rgb(182, 33, 33);
+}
+
+.maps-introduce {
+    display: flex;
+}
+
+.maps-introduce p {
+    font-size: 20px;
+    margin-left: 50px;
+    color: rgb(22, 21, 21);
+    padding-bottom: 20px;
+}
+
+input {
+    display: none;
+}
+
+.big {
+    position: relative;
+    width: 100%;
+    height: 1000px;
+    margin-bottom: 20px;
+}
+
+.pic {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+#img1:checked~.big .pic1 {
+    opacity: 1;
+}
+
+#img2:checked~.big .pic2 {
+    opacity: 1;
+}
+
+#img3:checked~.big .pic3 {
+    opacity: 1;
+}
+
+#img4:checked~.big .pic4 {
+    opacity: 1;
+}
+
+#img5:checked~.big .pic5 {
+    opacity: 1;
+}
+
+#img6:checked~.big .pic6 {
+    opacity: 1;
+}
+
+#img7:checked~.big .pic7 {
+    opacity: 1;
+}
+
+#img8:checked~.big .pic8 {
+    opacity: 1;
+}
+
+#img9:checked~.big .pic9 {
+    opacity: 1;
+}
+
+#img10:checked~.big .pic10 {
+    opacity: 1;
+}
+
+#img11:checked~.big .pic11 {
+    opacity: 1;
+}
+
+#img12:checked~.big .pic12 {
+    opacity: 1;
+}
+
+#img13:checked~.big .pic13 {
+    opacity: 1;
+}
+
+#img14:checked~.big .pic14 {
+    opacity: 1;
+}
+
+#img15:checked~.big .pic15 {
+    opacity: 1;
+}
+
+#img16:checked~.big .pic16 {
+    opacity: 1;
+}
+
+#img17:checked~.big .pic17 {
+    opacity: 1;
+}
+
+#img18:checked~.big .pic18 {
+    opacity: 1;
+}
+
+#img19:checked~.big .pic19 {
+    opacity: 1;
+}
+
+#img20:checked~.big .pic20 {
+    opacity: 1;
+}
+
+#img21:checked~.big .pic21 {
+    opacity: 1;
+}
+
+#img22:checked~.big .pic22 {
+    opacity: 1;
+}
+
+#img23:checked~.big .pic23 {
+    opacity: 1;
+}
+
+#img24:checked~.big .pic24 {
+    opacity: 1;
+}
+
+#img25:checked~.big .pic25 {
+    opacity: 1;
+}
+
+#img26:checked~.big .pic26 {
+    opacity: 1;
+}
+
+#img27:checked~.big .pic27 {
+    opacity: 1;
+}
+
+#img28:checked~.big .pic28 {
+    opacity: 1;
+}
+
+#img29:checked~.big .pic29 {
+    opacity: 1;
+}
+
+#img30:checked~.big .pic30 {
+    opacity: 1;
+}
+
+#img31:checked~.big .pic31 {
+    opacity: 1;
+}
+
+#img32:checked~.big .pic32 {
+    opacity: 1;
+}
+
+#img33:checked~.big .pic33 {
+    opacity: 1;
+}
+
+#img34:checked~.big .pic34 {
+    opacity: 1;
+}
+
+#img35:checked~.big .pic35 {
+    opacity: 1;
+}
+
+#img36:checked~.big .pic36 {
+    opacity: 1;
+}
+
+#img37:checked~.big .pic37 {
+    opacity: 1;
+}
+
+#img38:checked~.big .pic38 {
+    opacity: 1;
+}
+
+#img39:checked~.big .pic39 {
+    opacity: 1;
+}
+
+#img40:checked~.big .pic40 {
+    opacity: 1;
+}
+
+#img41:checked~.big .pic41 {
+    opacity: 1;
+}
+
+#img42:checked~.big .pic42 {
+    opacity: 1;
+}
+
+#img43:checked~.big .pic43 {
+    opacity: 1;
+}
+
+#img44:checked~.big .pic44 {
+    opacity: 1;
+}
+
+#img45:checked~.big .pic45 {
+    opacity: 1;
+}
+
+#img46:checked~.big .pic46 {
+    opacity: 1;
+}
+
+#img47:checked~.big .pic47 {
+    opacity: 1;
+}
+
+#img48:checked~.big .pic48 {
+    opacity: 1;
+}
+
+#img49:checked~.big .pic49 {
+    opacity: 1;
+}
+
+#img50:checked~.big .pic50 {
+    opacity: 1;
+}
+
+#img51:checked~.big .pic51 {
+    opacity: 1;
+}
+
+#img52:checked~.big .pic52 {
+    opacity: 1;
+}
+
+#img53:checked~.big .pic53 {
+    opacity: 1;
+}
+
+#img54:checked~.big .pic54 {
+    opacity: 1;
+}
+
+#img55:checked~.big .pic55 {
+    opacity: 1;
+}
+
+#img56:checked~.big .pic56 {
+    opacity: 1;
+}
+
+#img57:checked~.big .pic57 {
+    opacity: 1;
+}
+
+#img58:checked~.big .pic58 {
+    opacity: 1;
+}
+
+#img59:checked~.big .pic59 {
+    opacity: 1;
+}
+
+#img60:checked~.big .pic60 {
+    opacity: 1;
+}
+
+#img61:checked~.big .pic61 {
+    opacity: 1;
+}
+
+#img62:checked~.big .pic62 {
+    opacity: 1;
+}
+
+#img63:checked~.big .pic63 {
+    opacity: 1;
+}
+
+#img64:checked~.big .pic64 {
+    opacity: 1;
+}
+
+#img65:checked~.big .pic65 {
+    opacity: 1;
+}
+
+#img66:checked~.big .pic66 {
+    opacity: 1;
+}
+
+#img67:checked~.big .pic67 {
+    opacity: 1;
+}
+
+#img68:checked~.big .pic68 {
+    opacity: 1;
+}
+
+#img69:checked~.big .pic69 {
+    opacity: 1;
+}
+
+#img70:checked~.big .pic70 {
+    opacity: 1;
+}
+
+#img71:checked~.big .pic71 {
+    opacity: 1;
+}
+
+#img72:checked~.big .pic72 {
+    opacity: 1;
+}
+
+#img73:checked~.big .pic73 {
+    opacity: 1;
+}
+
+#img74:checked~.big .pic74 {
+    opacity: 1;
+}
+
+#img75:checked~.big .pic75 {
+    opacity: 1;
+}
+
+#img76:checked~.big .pic76 {
+    opacity: 1;
+}
+
+#img77:checked~.big .pic77 {
+    opacity: 1;
+}
+
+#img78:checked~.big .pic78 {
+    opacity: 1;
+}
+
+#img79:checked~.big .pic79 {
+    opacity: 1;
+}
+
+#img80:checked~.big .pic80 {
+    opacity: 1;
+}
+
+#img81:checked~.big .pic81 {
+    opacity: 1;
+}
+
+#img82:checked~.big .pic82 {
+    opacity: 1;
+}
+
+#img83:checked~.big .pic83 {
+    opacity: 1;
+}
+
+#img84:checked~.big .pic84 {
+    opacity: 1;
+}
+
+#img85:checked~.big .pic85 {
+    opacity: 1;
+}
+
+#img86:checked~.big .pic86 {
+    opacity: 1;
+}
+
+#img87:checked~.big .pic87 {
+    opacity: 1;
+}
+
+#img88:checked~.big .pic88 {
+    opacity: 1;
+}
+
+#img89:checked~.big .pic89 {
+    opacity: 1;
+}
+
+#img90:checked~.big .pic90 {
+    opacity: 1;
+}
+
+.thumb {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.thumb img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.thumb img:hover {
+    transform: scale(1.05);
+}
